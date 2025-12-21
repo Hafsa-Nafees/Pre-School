@@ -25,7 +25,7 @@ export default function Contact() {
             </p>
 
             <div className="max-w-md mx-auto text-center">
-                <p className="font-medium">📞 +94 70 000 0000</p>
+                <p className="font-medium">📞 +94 7x xxx xxxx</p>
                 <p className="font-medium mt-2">📍Colombo, Sri Lanka</p>
             </div>
         </section>
